@@ -13,7 +13,7 @@ export default (
   searchValue?: string,
   filterOption?: SelectProps['filterOption'],
   optionFilterProp?: string[],
-  childrenAsData = false,
+  childrenAsData?: boolean,
 ) => {
   return React.useMemo(() => {
     if (!searchValue || filterOption === false) {
